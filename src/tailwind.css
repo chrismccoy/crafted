@@ -1,0 +1,355 @@
+@tailwind base;
+@tailwind components;
+
+@layer base {
+  :root {
+    --accent: #18181b;
+    --accent-soft: #f4f4f5;
+  }
+
+  body {
+    font-family: "Geist", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 8px;
+  }
+
+  .rich {
+    font-size: 17px;
+    line-height: 1.75;
+    color: #3f3f46;
+  }
+  .rich > * + * {
+    margin-top: 1.25rem;
+  }
+  .rich h2 {
+    font-size: 26px;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #18181b;
+    margin-top: 3rem;
+    scroll-margin-top: 88px;
+  }
+  .rich h3 {
+    font-size: 19px;
+    line-height: 1.3;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: #18181b;
+    margin-top: 2rem;
+    scroll-margin-top: 88px;
+  }
+  .rich h2 + p,
+  .rich h3 + p {
+    margin-top: 0.75rem;
+  }
+  .rich a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-color: #d4d4d8;
+  }
+  .rich a:hover {
+    text-decoration-color: var(--accent);
+  }
+  .rich strong {
+    color: #18181b;
+    font-weight: 600;
+  }
+  .rich ul,
+  .rich ol {
+    padding-left: 1.25rem;
+  }
+  .rich ul {
+    list-style: none;
+  }
+  .rich ul > li {
+    position: relative;
+    padding-left: 1.25rem;
+  }
+  .rich ul > li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.7em;
+    width: 6px;
+    height: 6px;
+    border-radius: 9999px;
+    background: var(--accent);
+  }
+  .rich ol {
+    list-style: decimal;
+  }
+  .rich li + li {
+    margin-top: 0.5rem;
+  }
+  .rich blockquote {
+    border-left: 3px solid var(--accent);
+    padding: 0.25rem 0 0.25rem 1.25rem;
+    font-size: 19px;
+    line-height: 1.6;
+    color: #18181b;
+    font-weight: 500;
+  }
+  .rich code {
+    font-family: "Geist Mono", monospace;
+    font-size: 0.86em;
+    background: #f4f4f5;
+    border: 1px solid #e4e4e7;
+    border-radius: 6px;
+    padding: 0.1em 0.4em;
+  }
+  .rich pre {
+    background: #18181b;
+    color: #e4e4e7;
+    border-radius: 16px;
+    padding: 1.25rem 1.5rem;
+    overflow-x: auto;
+    font-family: "Geist Mono", monospace;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  .rich pre code {
+    background: none;
+    border: none;
+    padding: 0;
+    color: inherit;
+    font-size: inherit;
+  }
+  .rich img {
+    border-radius: 16px;
+    border: 1px solid #e4e4e7;
+    max-width: 100%;
+    height: auto;
+  }
+  .rich .gallery img {
+    border: none;
+    border-radius: 0;
+  }
+  .rich figure {
+    margin-top: 1.75rem;
+  }
+  .rich hr {
+    border: none;
+    border-top: 1px solid #e4e4e7;
+    margin: 2.5rem 0;
+  }
+
+  .rich .table-wrap {
+    overflow-x: auto;
+  }
+  .rich table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    border: 1px solid #e4e4e7;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .rich thead {
+    background: #fafafa;
+  }
+  .rich th {
+    text-align: left;
+    font-weight: 600;
+    color: #18181b;
+  }
+  .rich th,
+  .rich td {
+    padding: 0.7rem 1rem;
+    border-bottom: 1px solid #f4f4f5;
+  }
+  .rich tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .rich .wp-caption-text,
+  .rich figcaption {
+    font-size: 12px;
+    color: #71717a;
+    margin-top: 0.5rem;
+    text-align: center;
+  }
+  .rich .alignleft {
+    float: left;
+    margin: 0 1.5rem 1rem 0;
+  }
+  .rich .alignright {
+    float: right;
+    margin: 0 0 1rem 1.5rem;
+  }
+  .rich .aligncenter {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 100000;
+  }
+  .skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+    background: #18181b;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    font-size: 13px;
+  }
+}
+
+@layer components {
+  .accent-text {
+    color: var(--accent);
+  }
+  .accent-dot {
+    background: var(--accent);
+  }
+  .accent-soft-bg {
+    background: var(--accent-soft);
+  }
+
+  .chip-active {
+    background: #111 !important;
+    color: #fff !important;
+    border-color: #111 !important;
+  }
+
+  .card-hide {
+    display: none !important;
+  }
+
+  .accent-bar {
+    background: var(--accent);
+  }
+
+  .accent-rule {
+    background: var(--accent);
+  }
+
+  .topic-radio:checked + label {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+
+  .pill-active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+
+  .toc-link.is-active {
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .toc-link.is-active .toc-tick {
+    background: var(--accent);
+  }
+
+  .crafted-video .wp-video,
+  .crafted-video .wp-video-shortcode,
+  .crafted-video video {
+    width: 100% !important;
+    max-width: 100%;
+    height: auto !important;
+  }
+}
+
+@tailwind utilities;
+
+@layer utilities {
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-pulse {
+      animation: none !important;
+    }
+    html {
+      scroll-behavior: auto;
+    }
+    * {
+      transition: none !important;
+    }
+  }
+}
+
+.pagination {
+  margin-top: 3rem;
+}
+.pagination .screen-reader-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+.pagination .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.pagination .page-numbers {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  min-width: 40px;
+  padding: 0 12px;
+  border-radius: 9999px;
+  border: 1px solid #e4e4e7;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  color: #18181b;
+  transition: border-color 0.2s;
+}
+.pagination .page-numbers:hover {
+  border-color: #18181b;
+}
+.pagination .page-numbers.current {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.pagination .page-numbers.dots {
+  border: 0;
+  background: transparent;
+  color: #a1a1aa;
+}
+
+.comment-list .children {
+  list-style: none;
+  margin-top: 1.5rem;
+  margin-left: 1rem;
+  padding-left: 1.25rem;
+  border-left: 1px solid #e4e4e7;
+}
+.comment-list .children > li + li {
+  margin-top: 1.5rem;
+}
+.comment-reply-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 12px;
+  font-weight: 500;
+  color: #71717a;
+  transition: color 0.2s;
+}
+.comment-reply-link:hover {
+  color: #18181b;
+}

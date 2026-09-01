@@ -1,0 +1,118 @@
+.crafted-field {
+	margin: 0 0 12px;
+}
+.crafted-field > label {
+	display: block;
+	font-weight: 600;
+	font-size: 12px;
+	margin-bottom: 4px;
+	color: #1d2327;
+}
+.crafted-field input.widefat,
+.crafted-field textarea.widefat {
+	margin-top: 2px;
+}
+
+.crafted-grid {
+	display: grid;
+	gap: 12px 16px;
+}
+.crafted-grid-2 {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.crafted-grid-4 {
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 782px) {
+	.crafted-grid-2,
+	.crafted-grid-4 {
+		grid-template-columns: 1fr;
+	}
+}
+
+#crafted_product h4 {
+	margin: 20px 0 8px;
+	padding-top: 14px;
+	border-top: 1px solid #dcdcde;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #50575e;
+}
+#crafted_product h4:first-of-type {
+	border-top: 0;
+	padding-top: 0;
+}
+
+.crafted-repeater-items {
+	margin: 0 0 10px;
+}
+.crafted-repeater-row {
+	position: relative;
+	display: flex;
+	align-items: flex-end;
+	gap: 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 12px;
+	margin-bottom: 8px;
+	background: #fff;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+.crafted-repeater-handle {
+	cursor: grab;
+	color: #a7aaad;
+	align-self: flex-end;
+	margin-bottom: 8px;
+	line-height: 1;
+	flex-shrink: 0;
+}
+.crafted-repeater-handle:hover {
+	color: #2271b1;
+}
+.crafted-repeater-handle:active {
+	cursor: grabbing;
+}
+.crafted-repeater-fields {
+	flex: 1;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+	gap: 8px 12px;
+	min-width: 0;
+}
+.crafted-repeater-fields .crafted-field {
+	margin: 0;
+}
+.crafted-repeater-remove {
+	flex-shrink: 0;
+	align-self: flex-end;
+	margin-bottom: 4px !important;
+}
+.crafted-repeater-add {
+	margin-top: 4px;
+}
+
+.crafted-btn-delete {
+	color: #b32d2e;
+	border-color: #b32d2e;
+}
+.crafted-btn-delete:hover,
+.crafted-btn-delete:focus {
+	background: #b32d2e;
+	border-color: #b32d2e;
+	color: #fff;
+}
+
+.crafted-repeater-row.crafted-dragging {
+	opacity: 0.7;
+}
+.crafted-sortable .crafted-placeholder {
+	border: 2px dashed #c3c4c7;
+	border-radius: 6px;
+	background: #f6f7f7;
+	margin-bottom: 8px;
+}
+
+#crafted_mode label {
+	font-size: 13px;
+}
